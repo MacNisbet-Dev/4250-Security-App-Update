@@ -106,7 +106,7 @@ class UserLoginSystem:
             img = qrcode.make(uri)
 
             # Display the QR code image
-            img = img.resize((200, 200), Image.ANTIALIAS)
+            img = img.resize((200, 200), Image.Resampling.LANCZOS)
             img_tk = ImageTk.PhotoImage(img)
             qr_code_window = tk.Toplevel(self.window)
             qr_code_window.title("QR Code")
